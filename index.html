@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商品検索ツール</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans JP',sans-serif;background:#f0f4f8;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px}
+  .wrap{max-width:560px;width:100%;text-align:center}
+  .logo{font-size:2.8rem;margin-bottom:12px}
+  h1{font-size:1.6rem;font-weight:700;color:#1a202c;margin-bottom:8px}
+  .sub{font-size:.9rem;color:#718096;margin-bottom:48px}
+  .cards{display:flex;flex-direction:column;gap:16px}
+  a.card{display:block;background:#fff;border:2px solid #e2e8f0;border-radius:16px;padding:28px 32px;text-decoration:none;color:inherit;transition:all .2s;text-align:left}
+  a.card:hover{border-color:#4f9eff;box-shadow:0 8px 24px rgba(79,158,255,.15);transform:translateY(-2px)}
+  .card-icon{font-size:2rem;margin-bottom:10px}
+  .card-title{font-size:1.1rem;font-weight:700;color:#1a202c;margin-bottom:6px}
+  .card-desc{font-size:.85rem;color:#718096;line-height:1.6}
+  .card-arrow{float:right;color:#4f9eff;font-size:1.4rem;margin-top:-30px}
+  .footer{margin-top:40px;font-size:.78rem;color:#a0aec0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">🔍</div>
+  <h1>商品検索ツール</h1>
+  <p class="sub">使いたいツールを選んでください</p>
+  <div class="cards">
+    <a class="card" href="set.html">
+      <div class="card-icon">📦</div>
+      <div class="card-title">セット構成 検索ツール</div>
+      <div class="card-desc">商品コードを入力して、セット商品の構成品コード・商品名・数量を確認できます。4,270件収録。</div>
+      <div class="card-arrow">›</div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="card-icon">🗂️</div>
+      <div class="card-title">商品コード 検索ツール</div>
+      <div class="card-desc">キーワードで商品コード・商品名・価格を検索できます。10,525件収録。</div>
+      <div class="card-arrow">›</div>
+    </a>
+  </div>
+  <div class="footer">© 商品管理ツール</div>
+</div>
+</body>
+</html>
